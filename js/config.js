@@ -177,7 +177,7 @@ export const CONFIG = {
     studio: 'Leoneigh Digital',
     campaignCode: 'LD-EPK-2025-07',
     /* Drop your artist/studio SVG or PNG wordmark here. */
-    logo: { src: 'assets/logo.svg', alt: 'Leoneigh — official wordmark' },
+    logo: { src: 'assets/Profile.jpg?v=2', alt: 'Leoneigh — LD monogram' },
   },
 
   hero: {
@@ -190,8 +190,8 @@ export const CONFIG = {
     artworkAlt: 'Obsidian Tapes campaign key art',
     artworkCaption: 'Key art — “Obsidian Tapes” EP · LD-004 · 300 DPI',
     meta: [
-      { label: 'Based', value: 'Johannesburg / Berlin' },
-      { label: 'Genre', value: 'Ambient Techno · Dub' },
+      { label: 'Based', value: 'Johannesburg' },
+      { label: 'Genre', value: 'R&B, Pop' },
       { label: 'Latest release', value: 'Obsidian Tapes EP' },
       { label: 'Imprint', value: 'Leoneigh Digital' },
     ],

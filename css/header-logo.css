@@ -35,11 +35,12 @@
 /* Dedicated logo container — swap CONFIG.brand.logo.src for a
    custom artist/studio SVG or PNG wordmark. */
 .brand-logo-slot {
+  position: relative;
   display: grid;
   place-items: center;
   width: 148px;
   height: 40px;
-  padding: 6px 12px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius-s);
   background: var(--surface);
@@ -52,11 +53,13 @@
 }
 
 .brand-logo-slot__img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  /* Neutralise colour cast on supplied marks */
-  filter: grayscale(1) contrast(1.05) brightness(1.05);
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
 }
 
 .brand-logo-slot.is-fallback .brand-logo-slot__fallback {
