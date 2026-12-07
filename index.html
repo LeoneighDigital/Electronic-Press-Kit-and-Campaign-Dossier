@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0A0A0A" />
+<title>LEONEIGH — Electronic Press Kit</title>
+<meta name="description" content="Electronic Press Kit & Campaign Dossier. High-resolution press stills, lossless audio, press bios and direct routing. Engineered by Leoneigh Digital." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath d='M13 14h8v36h30v8H13z' fill='%23F5F5F5'/%3E%3C/svg%3E" />
+
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/shell.css" />
+<link rel="stylesheet" href="css/header-logo.css" />
+<link rel="stylesheet" href="css/hero-media.css" />
+<link rel="stylesheet" href="css/gallery-lightbox.css" />
+<link rel="stylesheet" href="css/bio-contact.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#app-viewport">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════════════════════
+       PERSISTENT SHELL HEADER
+       ══════════════════════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+
+      <a class="brand" href="#/overview" aria-label="Leoneigh — home">
+        <span class="brand-logo-slot" id="brand-logo-slot" data-logo-slot>
+          <!-- hydrated by js/app.js from CONFIG.brand.logo -->
+        </span>
+        <span class="brand__meta">
+          <span class="brand__name" data-brand-name>LEONEIGH</span>
+          <span class="brand__code" data-brand-code>LD-EPK-2025-07</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Press kit sections">
+        <a class="site-nav__link" href="#/overview" data-route="overview">Overview</a>
+        <a class="site-nav__link" href="#/media" data-route="media">Media</a>
+        <a class="site-nav__link" href="#/stills" data-route="stills">Stills</a>
+        <a class="site-nav__link" href="#/bio" data-route="bio">Bio</a>
+        <a class="site-nav__link" href="#/contact" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="btn btn--solid" type="button" data-presspack-open>
+          <span class="btn__dot" aria-hidden="true"></span>
+          Download Press Kit (.ZIP)
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════════
+       ROUTED VIEWPORT
+       ══════════════════════════════════════════════════════════ -->
+  <main id="app-viewport" tabindex="-1">
+    <noscript>
+      <p style="padding:48px;font-family:monospace;color:#9A9A9A">
+        This press kit requires JavaScript for the hash router and media player.
+      </p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="label">Leoneigh Digital · Obsidian Dark-Editorial System</p>
+      <p class="label" data-footer-code>LD-EPK-2025-07 · © 2025</p>
+    </div>
+  </footer>
+
+  <!-- Modal / overlay root (press-pack controller) -->
+  <div id="modal-root"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
