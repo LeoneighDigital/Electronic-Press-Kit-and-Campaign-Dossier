@@ -99,11 +99,11 @@ function demoAudio({ seconds = 10, root = 196, sampleRate = 16000 } = {}) {
 /* ── Campaign copy ─────────────────────────────────────────── */
 const BIOS = {
   short:
-    'Leoneigh is a producer and sound designer building low-lit, high-resolution electronic music — ambient techno scored for empty rooms and long drives.',
+    'Leoneigh is a Johannesburg-based producer and sound designer creating relaxed R&B and pop with a cinematic edge. Warm low end, measured rhythms, thoughtful melodies and atmospheric textures give the music an intimate, spacious feel—made for late nights, quiet rooms and long drives. The songs invite listeners to pause and reflect.',
   medium:
-    'Leoneigh is a producer and sound designer working between Johannesburg and Berlin. Their records sit at the intersection of ambient techno, dub architecture and cinematic sound design — patient structures, deep low end, and an obsessive attention to the space between notes.\n\nSince 2019 the project has released three EPs through Leoneigh Digital, scored two short films, and toured a live A/V set across southern Africa and northern Europe.',
+    'Leoneigh is a Johannesburg-based producer and sound designer making relaxed R&B and pop with a cinematic sensibility. Their music pairs warm low end and unhurried rhythms with vivid melodies and carefully layered textures. The arrangements leave room to breathe, balancing intimacy with a spacious, filmic sound.\n\nSince 2019, Leoneigh has released three EPs through Leoneigh Digital, composed music for two short films and toured a live audiovisual set across southern Africa and northern Europe. The project brings the same attention to atmosphere to the studio and the stage, shaping each performance from electronic instruments, recorded sounds and visual elements. Press, booking and sync enquiries are handled directly by the studio.\n\nEach arrangement gives melodies and recorded sounds room to unfold, while considered production keeps the songs cohesive, intimate and clear. The result is music with a strong sense of place and an inviting, unhurried character from the first note onward.',
   full:
-    'Leoneigh is a producer, sound designer and label operator working between Johannesburg and Berlin. The project began in 2019 as a private archive of field recordings made on overnight bus routes — engine hum, platform announcements, rain on corrugated steel — later shaped into the slow-blooming electronic structures that define the Leoneigh catalogue.\n\nTheir music sits at the intersection of ambient techno, dub architecture and cinematic sound design: patient arrangement, deep low end, and an obsessive attention to the space between notes. Each release is accompanied by a visual dossier of original stills and short-form film, produced in-house under the Leoneigh Digital imprint.\n\nThe discography includes three EPs — "Concrete Lullabies" (2021), "Night Shift" (2023) and "Obsidian Tapes" (2025) — alongside scoring work for two short films and a commissioned installation for the Market Theatre foyer programme. Live, Leoneigh performs a hybrid A/V set built around a modular case, a tape machine and a single overhead projector.\n\nPress and sync enquiries are handled directly by the studio.',
+    'Leoneigh is a Johannesburg-based producer, sound designer and label operator creating relaxed R&B and pop shaped by cinematic sound design. The project began in 2019 as a personal archive of field recordings made on overnight bus routes: engine hum, platform announcements and rain on corrugated steel. Those sounds became part of a distinctive production style built around warm low end, unhurried rhythms, vivid melodies and carefully layered atmosphere.\n\nEach release is accompanied by a visual dossier of original stills and short-form film, produced in-house under the Leoneigh Digital imprint. The discography includes three EPs — "Concrete Lullabies" (2021), "Night Shift" (2023) and "Obsidian Tapes" (2025) — alongside music composed for two short films and a commissioned installation for the Market Theatre foyer programme.\n\nOn stage, Leoneigh performs a hybrid audiovisual set using electronic instruments, tape and projected imagery. The performance carries the music’s intimate, spacious character into a live setting, drawing on recorded sounds and carefully shaped arrangements. Press, booking and sync enquiries are handled directly by the studio.',
 };
 
 const CREDITS = [
@@ -118,20 +118,20 @@ const CREDITS = [
 ];
 
 const TRACKS = [
-  { id: 'ld-001', title: 'Concrete Lullaby', meta: 'Obsidian Tapes EP · 2025', format: 'WAV 24/48', bpm: '118', isrc: 'ZALD12500001', duration: '06:12', root: 174.61 },
-  { id: 'ld-002', title: 'Night Shift (Edit)', meta: 'Obsidian Tapes EP · 2025', format: 'WAV 24/48', bpm: '124', isrc: 'ZALD12500002', duration: '04:48', root: 196.0 },
-  { id: 'ld-003', title: 'Platform 9, 04:40', meta: 'Concrete Lullabies · 2021', format: 'WAV 24/48', bpm: '—', isrc: 'ZALD12100007', duration: '08:31', root: 146.83 },
+  { id: 'ld-001', title: 'Concrete Lullaby', meta: 'Obsidian Tapes EP · 2025', format: 'Demo WAV · 16-bit / 16 kHz', bpm: '118', isrc: 'ZALD12500001', duration: '06:12', root: 174.61 },
+  { id: 'ld-002', title: 'Night Shift (Edit)', meta: 'Obsidian Tapes EP · 2025', format: 'Demo WAV · 16-bit / 16 kHz', bpm: '124', isrc: 'ZALD12500002', duration: '04:48', root: 196.0 },
+  { id: 'ld-003', title: 'Platform 9, 04:40', meta: 'Concrete Lullabies · 2021', format: 'Demo WAV · 16-bit / 16 kHz', bpm: '—', isrc: 'ZALD12100007', duration: '08:31', root: 146.83 },
 ];
 
 const STILLS = [
-  { id: 'still-01', title: 'Campaign Portrait 01', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: '300 DPI', dims: '4000 × 6000 px', credit: 'K. Adeyemi', art: { base: '#1B1B1B', glow: '#333333', label: 'PORTRAIT 01', sub: 'OBSIDIAN TAPES' } },
-  { id: 'still-02', title: 'Campaign Portrait 02', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: '300 DPI', dims: '4000 × 6000 px', credit: 'K. Adeyemi', art: { base: '#141414', glow: '#2A2A2A', label: 'PORTRAIT 02', sub: 'NIGHT SHIFT' } },
-  { id: 'still-03', title: 'Studio Floor / BTS', category: 'BTS', ratio: '3-2', aspect: '3:2', dpi: '300 DPI', dims: '6000 × 4000 px', credit: 'K. Adeyemi', art: { base: '#191919', glow: '#2E2E2E', label: 'BTS 01', sub: 'STUDIO FLOOR' } },
-  { id: 'still-04', title: 'Modular Case Detail', category: 'BTS', ratio: '3-2', aspect: '3:2', dpi: '300 DPI', dims: '6000 × 4000 px', credit: 'Leoneigh Digital', art: { base: '#101010', glow: '#282828', label: 'BTS 02', sub: 'MODULAR DETAIL' } },
-  { id: 'still-05', title: 'Key Art — Obsidian Tapes', category: 'Key Art', ratio: '1-1', aspect: '1:1', dpi: '300 DPI', dims: '5000 × 5000 px', credit: 'Leoneigh Digital', art: { base: '#0F0F0F', glow: '#2F2F2F', label: 'KEY ART', sub: 'OBSIDIAN TAPES' } },
-  { id: 'still-06', title: 'Key Art — Night Shift', category: 'Key Art', ratio: '1-1', aspect: '1:1', dpi: '300 DPI', dims: '5000 × 5000 px', credit: 'Leoneigh Digital', art: { base: '#151515', glow: '#343434', label: 'KEY ART', sub: 'NIGHT SHIFT' } },
-  { id: 'still-07', title: 'Live A/V — Wide', category: 'BTS', ratio: '16-9', aspect: '16:9', dpi: '220 DPI', dims: '3840 × 2160 px', credit: 'S. Brandt', art: { base: '#121212', glow: '#2B2B2B', label: 'LIVE A/V', sub: 'WIDE 4K' } },
-  { id: 'still-08', title: 'Editorial Portrait 03', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: '300 DPI', dims: '4000 × 6000 px', credit: 'K. Adeyemi', art: { base: '#171717', glow: '#303030', label: 'PORTRAIT 03', sub: 'PRESS SET' } },
+  { id: 'still-01', title: 'Campaign Portrait 01', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: 'SVG preview', dims: '1400 × 2100 px', credit: 'K. Adeyemi', art: { base: '#1B1B1B', glow: '#333333', label: 'PORTRAIT 01', sub: 'OBSIDIAN TAPES' } },
+  { id: 'still-02', title: 'Campaign Portrait 02', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: 'SVG preview', dims: '1400 × 2100 px', credit: 'K. Adeyemi', art: { base: '#141414', glow: '#2A2A2A', label: 'PORTRAIT 02', sub: 'NIGHT SHIFT' } },
+  { id: 'still-03', title: 'Studio Floor / BTS', category: 'BTS', ratio: '3-2', aspect: '3:2', dpi: 'SVG preview', dims: '1400 × 933 px', credit: 'K. Adeyemi', art: { base: '#191919', glow: '#2E2E2E', label: 'BTS 01', sub: 'STUDIO FLOOR' } },
+  { id: 'still-04', title: 'Modular Case Detail', category: 'BTS', ratio: '3-2', aspect: '3:2', dpi: 'SVG preview', dims: '1400 × 933 px', credit: 'Leoneigh Digital', art: { base: '#101010', glow: '#282828', label: 'BTS 02', sub: 'MODULAR DETAIL' } },
+  { id: 'still-05', title: 'Key Art — Obsidian Tapes', category: 'Key Art', ratio: '1-1', aspect: '1:1', dpi: 'SVG preview', dims: '1400 × 1400 px', credit: 'Leoneigh Digital', art: { base: '#0F0F0F', glow: '#2F2F2F', label: 'KEY ART', sub: 'OBSIDIAN TAPES' } },
+  { id: 'still-06', title: 'Key Art — Night Shift', category: 'Key Art', ratio: '1-1', aspect: '1:1', dpi: 'SVG preview', dims: '1400 × 1400 px', credit: 'Leoneigh Digital', art: { base: '#151515', glow: '#343434', label: 'KEY ART', sub: 'NIGHT SHIFT' } },
+  { id: 'still-07', title: 'Live A/V — Wide', category: 'BTS', ratio: '16-9', aspect: '16:9', dpi: 'SVG preview', dims: '1920 × 1080 px', credit: 'S. Brandt', art: { base: '#121212', glow: '#2B2B2B', label: 'LIVE A/V', sub: 'WIDE 4K' } },
+  { id: 'still-08', title: 'Editorial Portrait 03', category: 'Portraits', ratio: '2-3', aspect: '2:3', dpi: 'SVG preview', dims: '1400 × 2100 px', credit: 'K. Adeyemi', art: { base: '#171717', glow: '#303030', label: 'PORTRAIT 03', sub: 'PRESS SET' } },
 ];
 
 /* ✅ Precompute the still records ONCE, before CONFIG exists.
@@ -181,18 +181,18 @@ export const CONFIG = {
   },
 
   hero: {
-    kicker: 'Electronic Press Kit · Campaign Dossier · 2025',
+    kicker: 'Electronic Press Kit · Artist Profile',
     title: 'Leoneigh',
-    subtitle: 'Night-Shift Electronics',
+    subtitle: 'Relaxed R&B · Cinematic Pop',
     statement:
-      'Low-lit, high-resolution electronic music. Leoneigh builds patient, architectural records from field recordings, modular synthesis and an almost unreasonable amount of silence — ambient techno for empty rooms and long drives. This dossier contains everything required to write, schedule or license the campaign.',
+      'Leoneigh is a Johannesburg-based producer and sound designer creating relaxed R&B and pop with a cinematic edge. Warm low end, measured rhythms, thoughtful melodies and atmospheric textures give the music an intimate, spacious feel. This dossier brings together the artist’s music, biography, visuals and contact details for press, booking and licensing.',
     artwork: plate({ w: 1400, h: 1750, base: '#171717', glow: '#333333', label: 'KEY ART / LD-004', sub: 'OBSIDIAN TAPES' }),
     artworkAlt: 'Obsidian Tapes campaign key art',
-    artworkCaption: 'Key art — “Obsidian Tapes” EP · LD-004 · 300 DPI',
+    artworkCaption: 'Artwork preview — “Obsidian Tapes” EP · LD-004',
     meta: [
       { label: 'Based', value: 'Johannesburg' },
-      { label: 'Genre', value: 'R&B, Pop' },
-      { label: 'Latest release', value: 'Obsidian Tapes EP' },
+      { label: 'Genre', value: 'Relaxed R&B · Pop' },
+      { label: 'Featured release', value: 'Obsidian Tapes EP · 2025' },
       { label: 'Imprint', value: 'Leoneigh Digital' },
     ],
   },
@@ -216,7 +216,7 @@ export const CONFIG = {
     audio: TRACKS.map((t) => ({
       ...t,
       src: demoAudio({ root: t.root, seconds: 10 }),
-      note: 'Replace src in js/config.js with your master file',
+      note: '10-second generated preview; replace src in js/config.js with the master',
     })),
     video: [
       {
@@ -313,8 +313,8 @@ export const CONFIG = {
       },
       {
         id: 'stills',
-        label: 'High-res press stills',
-        note: '300 DPI · portraits, BTS, key art',
+        label: 'Campaign artwork previews',
+        note: 'Generated SVG previews · not print-ready',
         type: 'asset',
         path: 'stills/',
         assets: STILL_RECORDS.map((s) => ({ name: s.file, src: s.src })),
